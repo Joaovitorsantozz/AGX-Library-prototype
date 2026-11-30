@@ -20,7 +20,7 @@ function AvailableBooksPage() {
     async function fetchBooks() {
       const response = await showBooksService();
       setBooks(
-        response.data.data.filter((item: any) => item.status == "available"),
+        response.data.data.filter((book:Book) => book.status == "available"),
       );
     }
 
