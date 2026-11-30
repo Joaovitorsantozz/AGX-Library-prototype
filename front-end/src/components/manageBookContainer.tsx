@@ -18,6 +18,7 @@ function ManageBooks({ books, deleteFunction }: ManageBooksProps) {
         await registerBookService(values);
         alert("Livro registrado");
       }catch(error){
+        alert("Erro ao registrar livro");
         console.log("erro ao registrar livro",error);
       }
   };
