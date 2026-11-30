@@ -28,7 +28,7 @@ function ManageBooks({ books, deleteFunction }: ManageBooksProps) {
     genre: yup.string().required(),
     status: yup.string().required(),
     isbn: yup.string().required(),
-    publishedYear: yup.number().required(),
+    publishedYear: yup.number().required().max(new Date().getFullYear()),
   });
   const [search, setSearch] = useState("");
 

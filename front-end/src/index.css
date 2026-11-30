@@ -866,6 +866,10 @@ body {
   padding: 20px;
   margin-bottom: 30px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+  & span {
+    color:red;
+    font-size: 10px;
+  }
 }
 
 .sectionTitle {
